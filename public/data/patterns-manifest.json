@@ -1,0 +1,125 @@
+{
+  "totalPatterns": 5500,
+  "categories": [
+    {
+      "id": "everyday-requests",
+      "nameHi": "रोज़मर्रा के अनुरोध और ज़रूरतें",
+      "nameEn": "Everyday Requests & Needs",
+      "count": 400
+    },
+    {
+      "id": "plans-future",
+      "nameHi": "भविष्य की योजनाएँ और इरादे",
+      "nameEn": "Plans, Future & Intentions",
+      "count": 300
+    },
+    {
+      "id": "past-experiences",
+      "nameHi": "बीते अनुभव और घटनाएँ",
+      "nameEn": "Past Experiences & Stories",
+      "count": 300
+    },
+    {
+      "id": "polite-questions",
+      "nameHi": "विनम्र प्रश्न और मदद माँगना",
+      "nameEn": "Polite Questions & Favours",
+      "count": 300
+    },
+    {
+      "id": "opinions-reasons",
+      "nameHi": "राय और कारण बताना",
+      "nameEn": "Opinions & Reasons",
+      "count": 350
+    },
+    {
+      "id": "conditional-if-then",
+      "nameHi": "शर्त वाले वाक्य (यदि–तो)",
+      "nameEn": "Conditional (If–Then)",
+      "count": 250
+    },
+    {
+      "id": "comparisons-preferences",
+      "nameHi": "तुलना और पसंद",
+      "nameEn": "Comparisons & Preferences",
+      "count": 250
+    },
+    {
+      "id": "time-schedules-habits",
+      "nameHi": "समय, दिनचर्या और आदतें",
+      "nameEn": "Time, Schedules & Habits",
+      "count": 300
+    },
+    {
+      "id": "office-daily-updates",
+      "nameHi": "दफ़्तर और दैनिक काम के अपडेट",
+      "nameEn": "Office & Daily Work Updates",
+      "count": 300
+    },
+    {
+      "id": "meetings-presentations",
+      "nameHi": "मीटिंग और प्रेज़ेंटेशन",
+      "nameEn": "Meetings & Presentations",
+      "count": 250
+    },
+    {
+      "id": "sales-discovery-pitching",
+      "nameHi": "सेल्स डिस्कवरी और पिच",
+      "nameEn": "Sales Discovery & Pitching",
+      "count": 300
+    },
+    {
+      "id": "negotiation-pricing",
+      "nameHi": "मोलभाव और क़ीमत चर्चा",
+      "nameEn": "Negotiation & Pricing",
+      "count": 250
+    },
+    {
+      "id": "client-follow-ups",
+      "nameHi": "क्लाइंट फ़ॉलो-अप और ईमेल",
+      "nameEn": "Client Follow-ups & Emails",
+      "count": 250
+    },
+    {
+      "id": "travel-directions",
+      "nameHi": "यात्रा और रास्ता पूछना",
+      "nameEn": "Travel, Directions & Transit",
+      "count": 250
+    },
+    {
+      "id": "restaurant-cafe",
+      "nameHi": "रेस्तरां और कैफ़े में ऑर्डर",
+      "nameEn": "Restaurant & Café Ordering",
+      "count": 250
+    },
+    {
+      "id": "shopping-returns",
+      "nameHi": "खरीदारी और वापसी",
+      "nameEn": "Shopping & Returns",
+      "count": 200
+    },
+    {
+      "id": "health-appointments",
+      "nameHi": "सेहत और डॉक्टर अपॉइंटमेंट",
+      "nameEn": "Health & Appointments",
+      "count": 200
+    },
+    {
+      "id": "feelings-apologies",
+      "nameHi": "भावनाएँ, माफ़ी और धन्यवाद",
+      "nameEn": "Feelings, Apologies & Gratitude",
+      "count": 250
+    },
+    {
+      "id": "passive-processes",
+      "nameHi": "प्रक्रिया और कर्मवाच्य वर्णन",
+      "nameEn": "Passive & Process Descriptions",
+      "count": 250
+    },
+    {
+      "id": "complex-connectors",
+      "nameHi": "जटिल योजक और उपवाक्य",
+      "nameEn": "Complex Connectors & Subclauses",
+      "count": 300
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "totalEntries": 12000,
+  "totalWordsBothLanguages": 24000,
+  "categories": [
+    {
+      "id": "daily-use",
+      "nameHi": "रोज़मर्रा के ज़रूरी शब्द",
+      "nameEn": "Daily-use",
+      "icon": "☀️",
+      "count": 1000,
+      "cefrFocus": "A1–A2"
+    },
+    {
+      "id": "people-relationships",
+      "nameHi": "लोग और रिश्ते",
+      "nameEn": "People & relationships",
+      "icon": "👥",
+      "count": 400,
+      "cefrFocus": "A1–A2"
+    },
+    {
+      "id": "home-household",
+      "nameHi": "घर और घरेलू सामान",
+      "nameEn": "Home & household",
+      "icon": "🏠",
+      "count": 400,
+      "cefrFocus": "A1–A2"
+    },
+    {
+      "id": "food-restaurants",
+      "nameHi": "खाना और रेस्तरां",
+      "nameEn": "Food & restaurants",
+      "icon": "🍽️",
+      "count": 500,
+      "cefrFocus": "A1–B1"
+    },
+    {
+      "id": "shopping-markets",
+      "nameHi": "खरीदारी और बाज़ार",
+      "nameEn": "Shopping & markets",
+      "icon": "🛍️",
+      "count": 400,
+      "cefrFocus": "A1–B1"
+    },
+    {
+      "id": "travel-transportation",
+      "nameHi": "यात्रा और परिवहन",
+      "nameEn": "Travel & transportation",
+      "icon": "🚆",
+      "count": 500,
+      "cefrFocus": "A1–B1"
+    },
+    {
+      "id": "time-dates-numbers",
+      "nameHi": "समय, तारीख़ और संख्याएँ",
+      "nameEn": "Time, dates & numbers",
+      "icon": "⏰",
+      "count": 250,
+      "cefrFocus": "A1–A2"
+    },
+    {
+      "id": "education-learning",
+      "nameHi": "शिक्षा और सीखना",
+      "nameEn": "Education & learning",
+      "icon": "📚",
+      "count": 400,
+      "cefrFocus": "A1–B2"
+    },
+    {
+      "id": "health-body",
+      "nameHi": "सेहत और शरीर",
+      "nameEn": "Health & body",
+      "icon": "🩺",
+      "count": 400,
+      "cefrFocus": "A1–B1"
+    },
+    {
+      "id": "emotions-feelings",
+      "nameHi": "भावनाएँ और एहसास",
+      "nameEn": "Emotions & feelings",
+      "icon": "💛",
+      "count": 350,
+      "cefrFocus": "A2–B2"
+    },
+    {
+      "id": "communication",
+      "nameHi": "संवाद और बातचीत",
+      "nameEn": "Communication",
+      "icon": "💬",
+      "count": 450,
+      "cefrFocus": "A2–B2"
+    },
+    {
+      "id": "technology-internet",
+      "nameHi": "तकनीक और इंटरनेट",
+      "nameEn": "Technology & internet",
+      "icon": "💻",
+      "count": 450,
+      "cefrFocus": "A2–B2"
+    },
+    {
+      "id": "business-management",
+      "nameHi": "व्यापार और प्रबंधन",
+      "nameEn": "Business & management",
+      "icon": "💼",
+      "count": 550,
+      "cefrFocus": "A2–B2"
+    },
+    {
+      "id": "sales-lead-generation",
+      "nameHi": "सेल्स और लीड जनरेशन",
+      "nameEn": "Sales & lead generation",
+      "icon": "📈",
+      "count": 400,
+      "cefrFocus": "B1–B2"
+    },
+    {
+      "id": "client-communication",
+      "nameHi": "क्लाइंट संवाद",
+      "nameEn": "Client communication",
+      "icon": "🤝",
+      "count": 350,
+      "cefrFocus": "B1–B2"
+    },
+    {
+      "id": "meetings-presentations",
+      "nameHi": "मीटिंग और प्रेज़ेंटेशन",
+      "nameEn": "Meetings & presentations",
+      "icon": "📊",
+      "count": 300,
+      "cefrFocus": "B1–B2"
+    },
+    {
+      "id": "negotiation-pricing",
+      "nameHi": "मोलभाव और क़ीमत तय करना",
+      "nameEn": "Negotiation & pricing",
+      "icon": "⚖️",
+      "count": 300,
+      "cefrFocus": "B1–B2"
+    },
+    {
+      "id": "finance-banking",
+      "nameHi": "वित्त और बैंकिंग",
+      "nameEn": "Finance & banking",
+      "icon": "🏦",
+      "count": 350,
+      "cefrFocus": "A2–B2"
+    },
+    {
+      "id": "society-culture",
+      "nameHi": "समाज और संस्कृति",
+      "nameEn": "Society & culture",
+      "icon": "🎭",
+      "count": 350,
+      "cefrFocus": "B1–B2"
+    },
+    {
+      "id": "environment-nature",
+      "nameHi": "पर्यावरण और प्रकृति",
+      "nameEn": "Environment & nature",
+      "icon": "🌿",
+      "count": 350,
+      "cefrFocus": "A2–B2"
+    },
+    {
+      "id": "politics-government",
+      "nameHi": "राजनीति और सरकार",
+      "nameEn": "Politics & government",
+      "icon": "🏛️",
+      "count": 300,
+      "cefrFocus": "B1–B2"
+    },
+    {
+      "id": "science-research",
+      "nameHi": "विज्ञान और शोध",
+      "nameEn": "Science & research",
+      "icon": "🔬",
+      "count": 350,
+      "cefrFocus": "B1–B2"
+    },
+    {
+      "id": "adjectives-descriptions",
+      "nameHi": "विशेषण और वर्णन",
+      "nameEn": "Adjectives & descriptions",
+      "icon": "🎨",
+      "count": 500,
+      "cefrFocus": "A1–B2"
+    },
+    {
+      "id": "verbs-actions",
+      "nameHi": "क्रियाएँ और कार्य",
+      "nameEn": "Verbs & actions",
+      "icon": "⚡",
+      "count": 900,
+      "cefrFocus": "A1–B2"
+    },
+    {
+      "id": "adverbs-connectors",
+      "nameHi": "क्रिया-विशेषण और योजक शब्द",
+      "nameEn": "Adverbs & connectors",
+      "icon": "🔗",
+      "count": 300,
+      "cefrFocus": "A2–B2"
+    },
+    {
+      "id": "idioms-expressions",
+      "nameHi": "मुहावरे और अभिव्यक्तियाँ",
+      "nameEn": "Idioms & expressions",
+      "icon": "✨",
+      "count": 400,
+      "cefrFocus": "B1–B2"
+    },
+    {
+      "id": "law-administration",
+      "nameHi": "क़ानून और प्रशासन",
+      "nameEn": "Law & administration",
+      "icon": "📜",
+      "count": 300,
+      "cefrFocus": "B1–B2"
+    },
+    {
+      "id": "advanced-abstract",
+      "nameHi": "उच्च स्तरीय और अमूर्त विचार",
+      "nameEn": "Advanced & abstract",
+      "icon": "🧠",
+      "count": 500,
+      "cefrFocus": "B1–B2"
+    }
+  ]
+}
