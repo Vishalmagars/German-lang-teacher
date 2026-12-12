@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { S3_CHAPTERS } from "@/data/s3-grammar";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://bhashabridge.local";
   const staticRoutes = [
